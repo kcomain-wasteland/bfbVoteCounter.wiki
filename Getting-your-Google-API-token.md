@@ -1,5 +1,11 @@
 ### In this section you will learn how to get your own Google API Token.
 
+Time required: **~3 minutes to ~15 minutes**
+
+Video Tutorial: 
+
+[![](https://kenny-pls.go-get-a.life/ZUi9nW.png)](https://www.youtube.com/watch?v=A2bvsAyzqtM)
+
 1. Open [this site](https://console.cloud.google.com)
 
 2. If you haven't create any projects yet, you might see this screen. Read and accept(if applicable) the Terms of Services. Click ``Agree and Continue`` afterwards.
